@@ -1,5 +1,6 @@
 # Spritoria Mobile Client 👀 
 Unofficial mobile client for Spritoria.com!
+
 -# Currently supported client are only Android.
 
 ## How to install?
